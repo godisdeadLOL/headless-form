@@ -1,0 +1,15 @@
+{
+  "name": "root",
+  "packageManager": "npm@10.9.3",
+  "version": "1.0.0",
+  "description": "",
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "turborepo": "^0.0.1"
+  },
+  "dependencies": {
+    "zod": "^4.1.5"
+  }
+}

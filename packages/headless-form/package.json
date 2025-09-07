@@ -1,0 +1,24 @@
+{
+	"name": "headless-form",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"dev": "tsc --watch"
+	},
+	"author": "",
+	"license": "ISC",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"default": "./dist/index.js"
+		},
+		"./helpers": {
+			"types": "./dist/helpers.d.ts",
+			"default": "./dist/helpers.js"
+		},
+		"./types": {
+			"types": "./dist/types.d.ts"
+		}
+	}
+}
